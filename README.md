@@ -1,4 +1,4 @@
-# Gen AI Practice
+# GENERATIVE AI PRACTICE
 
 A Python learning project for experimenting with LangChain and generative AI.
 It includes a LangChain basics notebook, a Groq-powered Streamlit chatbot with
