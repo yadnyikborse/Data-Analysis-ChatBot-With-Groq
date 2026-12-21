@@ -97,7 +97,18 @@ uv run streamlit run LANGCHAIN_BASICS/qachatbot.py
 ```
 
 Streamlit prints the local URL when the app starts.
-The chatbot will be available at [http://localhost:8501](http://localhost:8501).
+The chatbot is available at:
+
+- Local URL: [http://localhost:8501](http://localhost:8501)
+- LAN URL: [http://192.168.0.100:8501](http://192.168.0.100:8501)
+
+The LAN URL can be opened from another device connected to the same network.
+The computer running the app must remain powered on and Streamlit must be
+started with network access enabled:
+
+```powershell
+uv run streamlit run LANGCHAIN_BASICS/qachatbot.py --server.address=0.0.0.0 --server.port=8501
+```
 
 ## Tests
 
