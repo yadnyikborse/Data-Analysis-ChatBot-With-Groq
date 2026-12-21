@@ -1,0 +1,14 @@
+langchain 
+langgraph
+python-dotenv
+langchain-groq
+langchain-openai
+streamlit
+pandas
+openpyxl
+xlrd
+pypdf
+python-docx
+pillow
+numpy
+rapidocr-onnxruntime
